@@ -29,7 +29,7 @@ cog, go to "update and security" and press "check for updates."
 
 ---
 
-<img src="https://raw.githubusercontent.com/Badgie/spotirec/dev/img/header/header-600x200.png" alt="img" align="right" width="600px">
+<img src="https://raw.githubusercontent.com/Badgie/spotirec/dev/img/header/header-600x200.png" alt="img" align="center" width="600px">
 
 The header image uses the Spotirec logo, and the
 [Klill Light](https://www.dafont.com/klill.font?l[]=10&l[]=1&text=Spotirec)
