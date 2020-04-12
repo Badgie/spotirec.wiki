@@ -27,3 +27,21 @@ To update, click the windows logo in the bottom left, click the
 cog, go to "update and security" and press "check for updates."
 ```
 
+---
+
+<img src="https://raw.githubusercontent.com/Badgie/spotirec/dev/img/header/header-600x200.png" alt="img" align="right" width="600px">
+
+The header image uses the Spotirec logo, and the
+[Klill Light](https://www.dafont.com/klill.font?l[]=10&l[]=1&text=Spotirec)
+font.
+
+---
+
+Two colours are used for both the logo and header.
+
+- Green
+  - Hex: #26a068
+  - RGB: 14.9, 62.7, 40.8
+- Gray
+  - Hex: #c8c8c8
+  - RGB: 78.4, 78.4, 78.4
