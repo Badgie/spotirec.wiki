@@ -1,1 +1,2 @@
-Welcome to the spotirec wiki!
+# Spotirec
+
