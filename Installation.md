@@ -6,6 +6,11 @@
   - [AUR](#aur-helper)
   - [Manual](#manual)
 
+---
+
+Currently, Spotirec is only supported on Linux, however both Windows and
+macOS are in the works.
+
 ### Linux
 
 #### AUR Helper
