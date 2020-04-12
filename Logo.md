@@ -40,8 +40,8 @@ font.
 Two colours are used for both the logo and header.
 
 - Green
-  - Hex: #26a068
-  - RGB: 14.9, 62.7, 40.8
+  - Hex: `#26a068`
+  - RGB: `14.9, 62.7, 40.8`
 - Gray
-  - Hex: #c8c8c8
-  - RGB: 78.4, 78.4, 78.4
+  - Hex: `#c8c8c8`
+  - RGB: `78.4, 78.4, 78.4`
