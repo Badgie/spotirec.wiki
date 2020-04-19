@@ -40,9 +40,18 @@ $ source /path/to/venv/bin/activate
 # install dependencies
 (venv) $ pip install -r requirements.txt
 ```
+
+Spotirec is installed as a python package, as such you need to create a small runner script, e.g. `run.py`
+
+```py
+from spotirec.main import run
+
+run()
+```
+
 You should now be set up and be good to go. Do a test run to make sure.
 ```
-(venv) $ python spotirec.py
+(venv) $ python run.py
 ```
 
 ### Code style

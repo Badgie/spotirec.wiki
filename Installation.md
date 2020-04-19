@@ -33,14 +33,12 @@ Once these are installed, you can proceed to install Spotirec
 git clone https://github.com/Badgie/spotirec.git
 cd spotirec
 
-mkdir -p /usr/lib/spotirec
 mkdir -p /usr/bin
 mkdir -p $HOME/.config/spotirec
 
 install tuning-opts -t $HOME/.config/spotirec
-install spotirec.py oauth2.py conf.py recommendation.py api.py -t /usr/lib/spotirec
 
-ln -s /usr/lib/spotirec/spotirec.py /usr/bin/spotirec
+python3 setup.py install --root="/" --prefix=/usr
 ```
 
 ---
