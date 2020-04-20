@@ -48,3 +48,12 @@ Run the script in terminal for a first time setup
 $ spotirec
 ```
 The first time setup will cache access and refresh tokens used to perform various remote actions on your spotify account. The first time setup will host a localhost port and open this in your browser. On this page you simply log in to your spotify account to authorize access to Spotirec - once this is done, you can close the page and exit the script.
+
+### PyPi
+Spotirec is also packaged for [PyPi](https://pypi.org/project/spotirec/) and can be installed with `pip`
+
+```
+pip install spotirec
+```
+
+Note that this is primarily useful for using Spotirec as a dependency package for other packages. If you want to use Spotirec as a standalone after installing via `pip`, you need to create a runner script alike the one explained [here](https://github.com/Badgie/spotirec/wiki/Development#setup) - otherwise you should follow the [manual](#manual) install steps.
