@@ -1,4 +1,3 @@
-# Troubleshooting
 
 If you encounter issues with Spotirec, you can try either passing the `--log` flag - this will log all outputs on all logging levels to a file in your config directory -, or the `--debug` flag - this will yield the same information, however, to your terminal instead. On errors, the former should be done automatically.
 

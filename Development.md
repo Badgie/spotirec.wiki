@@ -1,5 +1,15 @@
 Any and all contributions to Spotirec are greatly appreciated.
 
+## Table of Contents
+- [Issues](#issues)
+- [Pull requests](#pull-requests)
+    - [Things to consider](#things-to-consider)
+    - [Prerequisites](#prerequisites)
+    - [Setup](#setup)
+    - [Code style](#code-style)
+    - [Tests](#tests)
+        - [Coverage](#coverage)
+
 ## Issues
 If you encounter a bug, or want a new feature in Spotirec, then please create an [issue](https://github.com/Badgie/spotirec/issues) using one of the templates. Before you make an issue, please ensure that your bug report or feature request is not already reported or requested.
 

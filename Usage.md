@@ -1,4 +1,3 @@
-# Usage
 
 ## Table of Contents
 

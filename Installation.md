@@ -1,10 +1,10 @@
-# Installation
 
 ## Table of Contents
 
 - [Linux](#linux)
   - [AUR](#aur-helper)
   - [Manual](#manual)
+- [PyPi](#pypi)
 
 ---
 
